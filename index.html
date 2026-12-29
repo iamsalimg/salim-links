@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#f6f2eb">
+  <meta name="theme-color" content="#080b09">
   <title>Salim Gheewalla — Connect, Explore &amp; Meet</title>
   <meta name="description" content="Founder & CEO of utilITise. Technologist, marketer and community builder. Connect with Salim, explore his work, read his writing or start a conversation.">
   <meta name="color-scheme" content="light">
@@ -19,10 +19,10 @@
   <meta name="twitter:site" content="@iamsalimg">
   <style>
     :root {
-      --paper:#f6f2eb; --ink:#22251f; --muted:#625f57; --line:#dcd6cc;
-      --wine:#583436; --wine-light:#efe6e1; --white:#fffdf9; --green:#254a3d;
-      --serif:Georgia,'Times New Roman',serif;
-      --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+      --paper:#080b09; --ink:#f5f1e8; --muted:#b2bbb3; --line:#324238;
+      --wine:#a0bda6; --wine-light:#111b15; --white:#16241c; --green:#a0bda6;
+      --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+      --sans:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
       --ease:cubic-bezier(.2,.7,.2,1);
     }
     *,*::before,*::after{box-sizing:border-box}
@@ -34,7 +34,7 @@
     button{cursor:pointer}
     button:disabled{cursor:default}
     :focus-visible{outline:3px solid var(--wine);outline-offset:5px;border-radius:3px}
-    ::selection{background:#e6cac3;color:#22251f}
+    ::selection{background:#e6cac3;color:#f5f1e8}
     .skip{position:fixed;top:-80px;left:20px;background:var(--ink);color:var(--paper);padding:12px 20px;z-index:10}
     .skip:focus{top:12px}
     .shell{width:min(1040px,calc(100% - 104px));margin:0 auto}
@@ -169,13 +169,26 @@
     @media print{.share-trigger,.quick-actions,.conversational-links,dialog{display:none!important}main{grid-template-columns:270px 1fr;gap:35px}.shell{width:100%}.profile{position:static}.portrait{width:200px;height:230px}.featured{-webkit-print-color-adjust:exact;print-color-adjust:exact}.topbar{height:60px}h1{font-size:42px}a{break-inside:avoid}footer{margin-top:15px}}
   </style>
   <noscript><style>.share-trigger{display:none}</style></noscript>
-</head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap"><style>
+.sg-signature{display:inline-flex;align-items:center;gap:16px;color:#f5f1e8;text-decoration:none;white-space:nowrap}
+.sg-signature .sg-initials{font:600 36px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:-.095em;padding-right:3px}
+.sg-signature .sg-name{font:600 11px/1.45 'DM Sans',sans-serif;text-transform:uppercase;letter-spacing:.17em;border-left:1px solid #425249;padding-left:16px}
+.sg-signature:hover .sg-initials{color:#a2bfa9}
+@media(max-width:700px){.sg-signature{gap:11px}.sg-signature .sg-name{font-size:9px;padding-left:11px;letter-spacing:.13em}.sg-signature .sg-initials{font-size:31px}}
+
+.topbar{height:88px}.portrait img{filter:grayscale(1)}.profile h1{font-weight:500;letter-spacing:-.05em;line-height:.91}.profile h1 span:last-child{color:var(--wine);font-style:italic}
+.primary{background:#264c39;color:var(--ink);border:1px solid #47765a}.primary:hover{background:#345d46}
+.featured{background:#112419;color:var(--ink);border:1px solid #365540}.featured-title img{display:block}.featured-main .eyebrow,.featured-sub,.featured-cta,.pitch-link{color:#c8dccc}.static-dot{background:#a0bda6}
+.row-title{font-weight:500}.section-label span:last-child{font-size:18px;color:var(--wine)}.role,.roles,.profile-proof,.row-desc,.featured-cta,.pitch-link{font-size:13px}
+.close-dialog{color:var(--ink)}.qr{color:#080b09}::selection{background:#b5cebc;color:#080b09}
+@media(max-width:700px){.topbar{height:70px}.profile h1{font-size:clamp(36px,11.5vw,56px)}.roles,.profile-proof,.row-desc{font-size:11px}.utility{font-size:12px}.section-label span:last-child{font-size:15px}}
+</style></head>
 <body>
   <a class="skip" href="#links">Skip to links</a>
   <div class="shell">
     <header class="topbar">
-      <a class="brand-lockup" href="https://gheewalla.org/" aria-label="Salim Gheewalla — full website" data-link-id="header-main-site">
-        <span class="monogram" aria-hidden="true">SG</span><span class="eyebrow top-label">The short version</span>
+      <a class="sg-signature" href="https://gheewalla.org/" aria-label="Salim Gheewalla — full website" data-link-id="header-main-site">
+        <span class="sg-initials" aria-hidden="true">SG</span><span class="sg-name">Salim Gheewalla</span>
       </a>
       <button class="share-trigger" type="button" aria-haspopup="dialog" aria-controls="share-dialog"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m0 0L8 7m4-4 4 4M6 11H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-1"/></svg><span>Share</span></button>
     </header>
@@ -195,13 +208,13 @@
         </a>
         <div class="quick-actions">
           <a class="utility" href="Salim-Gheewalla.vcf" download="Salim-Gheewalla.vcf" data-link-id="save-contact"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="9" r="2.5"/><path d="M8 17a4 4 0 0 1 8 0M2 7h4M2 12h4M2 17h4"/></svg> Save my contact</a>
-          <a class="utility" href="https://calendly.com/salimgheewalla" target="_blank" rel="noopener noreferrer" data-link-id="book-time"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M8 15h2M14 15h2"/></svg> Book time with me</a>
+          <a class="utility" href="https://gheewalla.org/calendar.html" target="_blank" rel="noopener noreferrer" data-link-id="book-time"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M8 15h2M14 15h2"/></svg> Book time with me</a>
         </div>
         <article class="featured" aria-label="utilITise, my current company">
-          <span class="featured-mark" aria-hidden="true"><img src="it-logo.jpg" alt=""></span>
+          
           <a class="featured-main" href="https://utilitise.com/" target="_blank" rel="noopener noreferrer" data-link-id="utilitise">
             <span class="eyebrow"><span class="static-dot"></span>My company / Self-healing IT</span>
-            <h2 class="featured-title">utilITise</h2>
+            <h2 class="featured-title"><img src="https://gheewalla.org/assets/brands/utilitise-white.png" width="144" height="43" alt="utilITise"></h2>
             <p class="featured-sub">A world where IT just works.</p>
             <span class="featured-cta">Explore the platform <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </a>
@@ -213,7 +226,7 @@
  <span class="row-copy"><span class="eyebrow">Substack / Blog</span><span class="row-title">Salim Gheewalla on Substack</span><span class="row-desc">AI, software, and the judgment behind building what matters.</span></span>
  <svg class="icon row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
  </a>
-<a class="link-row" href="https://gheewalla.org/#writing" target="_blank" rel="noopener noreferrer" data-link-id="writing">
+<a class="link-row" href="https://gheewalla.org/ideas.html" target="_blank" rel="noopener noreferrer" data-link-id="writing">
  <span class="row-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 4 6 6M4 20l5-1L21 7a2.1 2.1 0 0 0 0-3l-1-1a2.1 2.1 0 0 0-3 0L5 15l-1 5ZM13 20h8"/></svg></span>
  <span class="row-copy"><span class="eyebrow">Writing & ideas</span><span class="row-title">Read my perspective.</span><span class="row-desc">AI, brand and the business of building.</span></span>
  <svg class="icon row-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
